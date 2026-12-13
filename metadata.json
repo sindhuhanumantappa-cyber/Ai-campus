@@ -1,0 +1,6 @@
+{
+  "name": "CAMPUS CREW",
+  "description": "Interactive 3D college campus navigation, branch-focused student registration, Class A & B PDF timetable management, AI rescheduling, and campus operations digital twin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
